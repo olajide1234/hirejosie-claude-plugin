@@ -19,5 +19,10 @@
     "on-call paging",
     "emergency calls",
     "local business"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://hirejosie.ai/privacy",
+  "documentationUrl": "https://hirejosie.ai/claude/",
+  "supportUrl": "https://hirejosie.ai/support",
+  "termsOfServiceUrl": "https://hirejosie.ai/terms"
 }
