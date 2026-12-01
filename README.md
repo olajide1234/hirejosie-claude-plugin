@@ -4,7 +4,7 @@ Set up and manage an AI phone receptionist for a local service business without 
 
 ## What is in this plugin
 
-- **A skill** (`manage-receptionist`) that teaches Claude the right order for setting up and running a receptionist: collect the business details, search and choose a US or Canadian phone number, confirm before buying it, walk through your carrier's call-forwarding code, then set up hours, call routing and emergency paging. Claude asks for your explicit yes before anything that buys a number, changes where real calls go, or rings someone's phone.
+- **A skill** (`manage-receptionist`) that teaches Claude the right order for setting up and running a receptionist: collect the business details, search and choose a US or Canadian phone number, confirm before buying it, walk through your carrier's call-forwarding code, then set up hours, call routing and emergency paging. Claude asks for your explicit yes before anything that buys a number, changes where real calls go, or rings someone's phone. Every call HireJosie places to another person (test transfers, test pages and real emergency pages) is an automated call that opens by saying it is from HireJosie, an AI receptionist.
 - **A connector** reference (`.mcp.json`) to the HireJosie MCP server at `https://api.hirejosie.ai/mcp`. Add or connect it under Connectors on the plugin's page, then sign in. Sign-in uses an emailed 6-digit code; there is no password, and no API key is stored in this plugin.
 
 ## Use it
