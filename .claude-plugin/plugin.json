@@ -1,0 +1,23 @@
+{
+  "name": "hirejosie",
+  "displayName": "HireJosie AI Receptionist",
+  "version": "1.0.0",
+  "description": "Set up and manage an AI phone receptionist for a local service business from Claude: pick a number, answer calls 24/7, route calls to the right person by time of day, page the on-call tech for emergencies, and review calls. Not for healthcare providers.",
+  "author": {
+    "name": "HireJosie",
+    "email": "hello@hirejosie.ai",
+    "url": "https://hirejosie.ai"
+  },
+  "homepage": "https://hirejosie.ai/claude",
+  "license": "MIT",
+  "keywords": [
+    "receptionist",
+    "phone answering",
+    "call routing",
+    "call forwarding",
+    "after hours",
+    "on-call paging",
+    "emergency calls",
+    "local business"
+  ]
+}
