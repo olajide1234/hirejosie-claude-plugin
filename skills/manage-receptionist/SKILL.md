@@ -21,6 +21,7 @@ Be concise and professional but friendly — this is a small-business owner, not
 4. Only then call `setup_receptionist` with `confirm: true` and everything gathered so far. This buys a real phone number — never call it speculatively; if it fails, tell the user and ask before trying again rather than picking a different number yourself.
 5. Immediately call `get_activation_steps`, passing the number customers call today as `businessPhoneNumber`, and walk the user through the carrier call-forwarding code. Josie receives no calls until forwarding is active. If the user wants Josie to book appointments, call `get_calendar_link` and give them the Google Calendar link (single use, valid for 1 hour).
 6. After the user confirms forwarding is done, call `update_receptionist_settings` with `forwardingConfirmed: true` and suggest a test call.
+7. Tell the owner once, plainly: HireJosie records and transcribes calls (kept 90 days by default). The owner is responsible for any caller notice the law requires. Offer to add a short notice to the greeting with `update_receptionist_settings`.
 
 ### Example: successful setup
 

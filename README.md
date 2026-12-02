@@ -15,6 +15,10 @@ Try: "Set up an AI receptionist for my plumbing company", "Send sales calls to D
 
 This plugin runs no code and makes no network requests itself. When you use it, Claude sends your business details (name, services, hours, routing numbers) and, when you ask, reads back call summaries and transcripts, through the HireJosie connector to your HireJosie account at hirejosie.ai. HireJosie uses Twilio for phone and SMS and Vapi for voice. It does not read your Claude conversations or files. See https://hirejosie.ai/privacy.
 
+## Calls, recording and caller notice
+
+HireJosie records and transcribes the calls its receptionist answers, and keeps recordings and transcripts for 90 days by default. The business owner is responsible for giving callers any notice the law requires, such as a recording notice, and can add one to the greeting by asking Claude. Calls HireJosie places to other people (test transfers, test pages and real emergency pages) are automated and open by saying they are from HireJosie, an AI receptionist.
+
 ## Limits
 
 US and Canadian numbers only. The receptionist's own number is chosen once at setup. Only you can set call forwarding with your carrier; the plugin gives you the exact codes. Not intended for healthcare providers or health information.

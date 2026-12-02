@@ -1,8 +1,8 @@
 {
   "name": "hirejosie",
   "displayName": "HireJosie AI Receptionist",
-  "version": "1.0.1",
-  "description": "Set up and manage an AI phone receptionist for a local service business from Claude: pick a number, answer calls 24/7, route calls to the right person by time of day, page the on-call tech for emergencies, and review calls. Not for healthcare providers.",
+  "version": "1.0.2",
+  "description": "Set up and manage an AI phone receptionist for a local service business from Claude: pick a number, answer calls 24/7, route calls to the right person by time of day, page the on-call tech for emergencies, and review calls. Not for healthcare providers. Calls HireJosie places to people (test calls and emergency pages) open by announcing that an AI receptionist is calling. Inbound calls are recorded and transcribed; the business owner is responsible for any caller notice the law requires.",
   "author": {
     "name": "HireJosie",
     "email": "hello@hirejosie.ai",
